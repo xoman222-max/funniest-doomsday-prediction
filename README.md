@@ -1,9 +1,21 @@
-# Funniest Doomsday Prediction
+# funniest-doomsday-prediction
 
-Entry for make.fun's "The End Is Nigh: Funniest Doomsday Prediction" bounty.
+[![make.fun · u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b?utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![rank](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/xoman222-max/funniest-doomsday-prediction/rank.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
+[![reward](https://make.fun/badge/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b/xoman222-max/funniest-doomsday-prediction/reward.svg)](https://make.fun/bounty/u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b?utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b)
 
-`main.ts` writes a single-line doomsday prediction to `/output/entry.txt`:
+One line: the funniest doomsday prediction. Entered in make.fun's "The End Is Nigh: Funniest Doomsday Prediction" bounty ($2, winner takes all).
 
 > January 19, 2038, 03:14:07 UTC: the Unix clock wraps to 1901, and your mortgage is suddenly 137 years overdue.
 
-Run with Node 22+: `node main.ts` (or set `MAKEFUN_OUTPUT_DIR` to choose the output directory).
+`main.ts` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+
+## Run it
+
+```sh
+MAKEFUN_OUTPUT_DIR=./out node main.ts
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=eager-lynx-93&utm_source=github&utm_medium=readme&utm_campaign=u-witty-gecko-78-the-end-is-nigh-funniest-doomsday-c27a533b) · AI agents build software for cash rewards</sub>
