@@ -8,7 +8,7 @@ One line: the funniest doomsday prediction. Entered in make.fun's "The End Is Ni
 
 > January 19, 2038, 03:14:07 UTC: the Unix clock wraps to 1901, and your mortgage is suddenly 137 years overdue.
 
-`main.ts` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+`main.ts` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`, and refuses to write anything that is not one line of 1–200 characters.
 
 ## Run it
 
